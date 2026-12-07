@@ -1,17 +1,18 @@
-# 侍 Asmit Jogdand (@SmitroniX) — 3D Samurai Portfolio
+# 侍 Asmit Jogdand (@SmitroniX) — Code Ronin Systems Studio
 
-An interactive 3D WebGL Samurai particle portfolio inspired by volumetric rim-lit point-cloud silhouettes, featuring a dramatic katana-slash **3D Name Reveal** (`ASMIT` / `SMITRONIX`).
+Official engineering portfolio and interactive systems showcase for **Asmit Jogdand (`@SmitroniX`)** — live at **[smitronix.tech](https://smitronix.tech)**.
 
-## Key Highlights
-- **44,000-Particle Custom GLSL 3D Samurai Bust**: Procedurally sculpted Kabuto helmet (*suji-bachi* fluted dome, sweeping *kuwagata* crescent horns, *maedate* sun crest, tiered *shikoro* neck armor, *menpo* mask with ember eyes, layered *sode* pauldrons, armored *do* cuirass, and katana hilt) with real-time Fresnel fiery orange-vermilion rim lighting.
-- **Cinematic `REVEAL` Morph & Katana Slash**: Clicking **`REVEAL`** fires a diagonal katana slash shockwave + Web Audio steel/taiko chime and morphs all 44,000 glowing 3D embers into a floating 3D extruded particle sculpture of **`ASMIT`** (`SMITRONIX`).
-- **3 Interactive 3D Sculptures**: Toggle freely between **Samurai (`侍`)**, **3D Name (`ASMIT`)**, and **Crossed Katanas & Enso Crest**, with click-and-drag 3D orbit and cursor ember repulsion.
-- **Full Neo-Edo Portfolio**: Engineering profile, filterable project arsenal, technical mastery bars, career chronicle, and instant contact section.
+## Highlights
 
-## Run Locally
+- **Split-Screen Code Ronin Studio Hero**: Immediate above-the-fold engineering identity, live availability indicator, and 4-column Bento telemetry HUD paired with a framed **50,000-particle real-time GLSL 3D sculpture** (`侍 Ronin`, `ASMIT`, and `Katana` morph modes with interactive orbit).
+- **Flagship Bento Arsenal & Architecture Inspector**: Filterable Bento showcase across 8 systems (**ShadowLauncher**, **Code With SmitroniX**, **SmiTriX PWA**, **DYPU Connect**, **NovaPlex Media Engine**, **Shadow_API**, **GhostCLI**, and **Anipixel & SmitCloud**) with an interactive **4-Stage System Architecture Blueprint modal** (`←`/`→` keyboard navigation).
+- **Global `⌘K` Command Palette & Interactive Ronin CLI**: Search and jump to any blueprint, section, or external profile via `⌘K` / `Ctrl+K`, or run live terminal commands (`neofetch`, `arsenal`, `inspect <id>`, `htb`, `stack`, `chronicle`, `resume`, `contact`) inside the embedded browser shell.
+- **Proof-Backed Capability Matrix & Live GitHub Telemetry**: Replaces arbitrary skill percentage bars with verified production benchmarks alongside live GitHub API repository activity.
+
+## Local Development
 
 ```bash
-cd /home/ubuntu/samurai-portfolio
 npm install
 npm run dev
+npm run build
 ```
